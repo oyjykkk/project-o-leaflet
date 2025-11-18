@@ -1,24 +1,4 @@
-# vue-demo
+# Leaflet 测距 Demo
 
-## Project setup
-```
-pnpm install
-```
+基于 Vue 3 + Leaflet + Geoman 的轻量测距页面，支持折线、矩形等几何的绘制与实时距离统计。
 
-### Compiles and hot-reloads for development
-```
-pnpm run serve
-```
-
-### Compiles and minifies for production
-```
-pnpm run build
-```
-
-### Lints and fixes files
-```
-pnpm run lint
-```
-
-### Customize configuration
-See [Configuration Reference](https://cli.vuejs.org/config/).
